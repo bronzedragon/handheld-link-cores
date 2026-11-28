@@ -48,3 +48,7 @@ Audit exact source revisions, per-file licenses, patch provenance and redistribu
 6. Approve licensing/provenance and draft C ABI/wire encoding.
 
 This is an initial audit, not confirmation of cross-core interoperability or a completed library.
+
+## Link-generation coverage
+
+See [Link generations and implementation map](link-generations.md). Audit cable, built-in and cartridge IR, and GBA RFU independently, including game-facing mode and transport distinctions, before ABI freeze.
