@@ -5,6 +5,7 @@ Status: draft, 2026-11-27. This is a design baseline, not an implementation or c
 NetLink provides a common link-peripheral interface for independent emulator instances and original handheld consoles connected through USB or network bridges. Initial scope is GB/GBC two-player serial; GBA and other modes are extensions. No ROM modifications are intended.
 
 - [Link generations and implementation map](link-generations.md)
+- [Gambatte patch-series audit](gambatte-audit.md)
 - [Cross-core implementation audit](core-audit.md)
 - [Architecture and repository layout](architecture.md)
 - [NETLINK/1.0 protocol](protocol.md)
